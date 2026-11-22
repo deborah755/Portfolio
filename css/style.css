@@ -99,7 +99,7 @@ iframe {
 }
 #contact {
     background-color: #e8eef6;
-    background-image: linear-gradient(rgba(255, 255, 255, 0.88), rgba(255, 255, 255, 0.88)),
+    background-image: linear-gradient(rgba(255, 255, 255, 0.55), rgba(255, 255, 255, 0.55)),
                       url("../images/contact-bg.jpg");
     background-size: cover;
     background-position: center;
@@ -249,11 +249,13 @@ aside {
 }
 aside {
     border-left: 6px solid #FF8C00;
-}
+    background-image: radial-gradient(circle at top left, #C19A6B, #F5EFE6 70%);
 footer {
     text-align: center;
     padding: 1.5rem 1rem;
     margin-top: 3rem;
+    background-color: #8B5E3C;
+    color: #F5EFE6;
 }
 fieldset {
     margin: 0 0 1rem;
@@ -302,4 +304,7 @@ header nav a:hover {
 header .btn {
     background-color: #C19A6B;
     color: #3E3028;
+}
+dialog::backdrop {
+    background-color: rgba(139, 94, 60, 0.6);
 }
