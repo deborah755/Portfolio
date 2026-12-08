@@ -358,3 +358,6 @@ dialog::backdrop {
 .card details {
     clear: both;
 }
+.card {
+    overflow: auto;
+}
