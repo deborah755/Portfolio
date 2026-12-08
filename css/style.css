@@ -440,3 +440,19 @@ footer {
     list-style: none;
     padding: 0;
 }
+#skills p:has(meter) {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+#skills meter {
+    width: 60%;
+}
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
