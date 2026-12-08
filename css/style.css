@@ -456,3 +456,15 @@ footer {
     grid-template-columns: repeat(3, 1fr);
     gap: 1.5rem;
 }
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+}
+
+.skill-block {
+    padding: 1rem;
+    border: 1px solid #C19A6B;
+    border-radius: 0.75rem;
+    background-color: #F5EFE6;
+}

@@ -98,89 +98,113 @@ onclick="document.getElementById('hireDialog').showModal()">
         allowfullscreen>
 </iframe>
 </aside>
+
 <section id="skills">
     <h2>Skills</h2>
-<ul>
-    <li>Programming Languages
-        <ul >
-            <li>Python</li>
-            <li>C++</li>
-        </ul>
-    </li>
 
-    <li>Web Development
-        <ul >
-            <li>HTML</li>
-            <li>CSS (learning)</li>
-            <li>JavaScript (next)</li>
-        </ul>
-    </li>
+    <div class="skills-grid">
 
-    <li>Database
-        <ul >
-            <li>MySQL</li>
-        </ul>
-    </li>
-</ul>
-<h3>Skill Levels</h3>
+        <!-- Box 1: Programming Skills -->
+        <div class="skill-block">
+            <h3>Programming Languages and Web Development</h3>
+            <ul>
+                <li>Programming Languages
+                    <ul>
+                        <li>Python</li>
+                        <li>C++</li>
+                    </ul>
+                </li>
 
-<p>
-    <label for="lvl-html">HTML</label>
-    <meter id="lvl-html" value="0.8" min="0" max="1">80%</meter>
-</p>
+                <li>Web Development
+                    <ul>
+                        <li>HTML</li>
+                        <li>CSS (learning)</li>
+                        <li>JavaScript (next)</li>
+                    </ul>
+                </li>
 
-<p>
-    <label for="lvl-css">CSS</label>
-    <meter id="lvl-css" value="0.6" min="0" max="1">60%</meter>
-</p>
+                <li>Database
+                    <ul>
+                        <li>MySQL</li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
 
-<p>
-    <label for="lvl-js">JavaScript</label>
-    <meter id="lvl-js" value="0.2" min="0" max="1"
-           low="0.3" high="0.7" optimum="1">20%</meter>
-</p>
-<p>
-    <label for="lvl-c++">C++</label>
-    <meter id="lvl-c++" value="0.8" min="0" max="1"
-           low="0.3" high="0.7" optimum="1">80%</meter>
-</p>
-<p>
-    <label for="lvl-python">Python</label>
-    <meter id="lvl-python" value="0.4" min="0" max="1"
-           low="0.3" high="0.7" optimum="1">40%</meter>
-</p>
-<h3>My Skills Chart</h3>
+        <!-- Box 2: Skill Levels -->
+        <div class="skill-block">
+            <h3>Skill Levels</h3>
 
-<canvas id="skillChart" width="300" height="150">
-    A chart showing my skill levels.
-</canvas>
-<h3>My Learning Roadmap</h3>
+            <p>
+                <label for="lvl-html">HTML</label>
+                <meter id="lvl-html" value="0.8" min="0" max="1">80%</meter>
+            </p>
 
-<ol type="1">
-    <li>Learn HTML structure and content</li>
-    <li>Learn CSS layout and design</li>
-    <li>Learn JavaScript and the DOM</li>
-    <li>Learn PHP and databases</li>
-    <li>Deploy my portfolio online</li>
-</ol>
+            <p>
+                <label for="lvl-css">CSS</label>
+                <meter id="lvl-css" value="0.6" min="0" max="1">60%</meter>
+            </p>
 
-<h3>Tools I Use</h3>
+            <p>
+                <label for="lvl-js">JavaScript</label>
+                <meter id="lvl-js" value="0.2" min="0" max="1"
+                       low="0.3" high="0.7" optimum="1">20%</meter>
+            </p>
 
-<dl>
-    <dt>VS Code</dt>
-    <dd>The code editor I use to write my programs and HTML.</dd>
+            <p>
+                <label for="lvl-c++">C++</label>
+                <meter id="lvl-c++" value="0.8" min="0" max="1"
+                       low="0.3" high="0.7" optimum="1">80%</meter>
+            </p>
 
-    <dt>Git and GitHub</dt>
-    <dd>Tools I use to save my code and share my projects online.</dd>
+            <p>
+                <label for="lvl-python">Python</label>
+                <meter id="lvl-python" value="0.4" min="0" max="1"
+                       low="0.3" high="0.7" optimum="1">40%</meter>
+            </p>
+        </div>
 
-    <dt>MySQL</dt>
-    <dd>A database tool I use to store and manage data.</dd>
+        <!-- Box 3: Skills Chart -->
+        <div class="skill-block">
+            <h3>My Skills Chart</h3>
 
-    <dt>CapCut</dt>
-    <dd>A video editor I use to create videos.</dd>
-</dl>
+            <canvas id="skillChart" width="300" height="150">
+                A chart showing my skill levels.
+            </canvas>
+        </div>
 
+        <!-- Box 4: Roadmap and Tools -->
+        <div class="skill-block">
+            <h3>My Learning Roadmap</h3>
+
+            <ol type="1">
+                <li>Learn HTML structure and content</li>
+                <li>Learn CSS layout and design</li>
+                <li>Learn JavaScript and the DOM</li>
+                <li>Learn PHP and databases</li>
+                <li>Deploy my portfolio online</li>
+            </ol>
+
+            <h3>Tools I Use</h3>
+
+            <dl>
+                <dt>VS Code</dt>
+                <dd>The code editor I use to write my programs and HTML.</dd>
+
+                <dt>Git and GitHub</dt>
+                <dd>Tools I use to save my code and share my projects online.</dd>
+
+                <dt>MySQL</dt>
+                <dd>A database tool I use to store and manage data.</dd>
+
+                <dt>CapCut</dt>
+                <dd>A video editor I use to create videos.</dd>
+            </dl>
+        </div>
+
+    </div>
 </section>
+
 <section id="projects">
     <h2>Projects</h2>
  <div class="project-grid">
