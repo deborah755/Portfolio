@@ -423,3 +423,11 @@ header nav ul {
     padding: 0;
     margin: 0;
 }
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    text-align: center;
+}
