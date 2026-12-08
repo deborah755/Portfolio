@@ -395,3 +395,13 @@ a.back-to-top {
     padding: 0.2rem 0.6rem;
     border-radius: 1rem;
 }
+.thank-you-box {
+    max-width: 600px;
+    margin: 5rem auto;
+    padding: 2rem;
+    text-align: center;
+    background-color: #F5EFE6;
+    border: 2px solid #C19A6B;
+    border-radius: 1rem;
+    box-shadow: 0 4px 10px rgba(62, 48, 40, 0.15);
+}
