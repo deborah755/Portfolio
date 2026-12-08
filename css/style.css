@@ -342,14 +342,15 @@ header .btn {
     color: #3E3028;
 }
 
-/* Dialog */
-
 dialog::backdrop {
     background-color: rgba(139, 94, 60, 0.6);
 }
 
-/* Projects Introduction */
-
 .projects-intro {
     color: #3E3028;
+}
+.screenshot {
+    float: right;
+    width: 30%;
+    margin: 0 1.5rem 1rem 0;
 }
