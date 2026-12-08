@@ -109,19 +109,20 @@ code, pre {
     border-left: 4px solid var(--orange-color);
 }
 
-.card img {
-    display: block;
+img,
+video,
+iframe {
     max-width: 100%;
     height: auto;
-    opacity: 0.85;
 }
 
 .card:hover img {
     opacity: 1;
 }
 
-video {
-    display: block;
+img,
+video,
+iframe {
     max-width: 100%;
     height: auto;
 }
@@ -497,4 +498,40 @@ footer {
     border: 1px solid var(--accent-color);
     border-radius: 0.75rem;
     background-color: var(--background-color);
+}
+.table-wrap {
+    width: 100%;
+    overflow-x: auto;
+}
+/* Lab 26 - Tablet responsiveness */
+@media (max-width: 768px) {
+    .project-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Lab 26 - Phone responsiveness */
+@media (max-width: 480px) {
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 2rem;
+    }
+
+    section,
+    aside {
+        padding: 1rem;
+    }
+
+    .screenshot {
+        float: none;
+        width: 100%;
+        margin: 0 0 1rem;
+    }
 }
