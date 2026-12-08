@@ -372,3 +372,15 @@ header nav {
     top: 0;
     z-index: 1000;
 }
+a.back-to-top {
+    position: fixed;
+    bottom: 1.5rem;
+    right: 1.5rem;
+    background-color: #C19A6B;
+    color: #3E3028;
+    padding: 0.5rem 1rem;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 0.5rem;
+    z-index: 1001;
+}
