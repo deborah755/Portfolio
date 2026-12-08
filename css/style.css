@@ -316,9 +316,6 @@ caption {
 ul ul {
     list-style-type: square;
 }
-
-/* Header Text */
-
 header h1 {
     color: #3E3028;
 }
@@ -383,4 +380,18 @@ a.back-to-top {
     text-decoration: none;
     border-radius: 0.5rem;
     z-index: 1001;
+}
+.card {
+    position: relative;
+}
+
+.badge {
+    position: absolute;
+    top: 0.75rem;
+    right: 0.75rem;
+    background-color: #C19A6B;
+    color: #3E3028;
+    font-size: 0.75rem;
+    padding: 0.2rem 0.6rem;
+    border-radius: 1rem;
 }
