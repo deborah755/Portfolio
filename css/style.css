@@ -431,3 +431,12 @@ footer {
     gap: 1rem;
     text-align: center;
 }
+#contact ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    list-style: none;
+    padding: 0;
+}
