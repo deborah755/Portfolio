@@ -515,7 +515,7 @@ footer {
     width: 100%;
     overflow-x: auto;
 }
-/* Lab 26 - Tablet responsiveness */
+
 @media (max-width: 768px) {
     .project-grid {
         grid-template-columns: repeat(2, 1fr);
@@ -526,7 +526,7 @@ footer {
     }
 }
 
-/* Lab 26 - Phone responsiveness */
+
 @media (max-width: 480px) {
     .project-grid {
         grid-template-columns: 1fr;
@@ -698,4 +698,9 @@ header nav a {
 #about audio {
     float: right;
     margin: 0 0 1rem 1.5rem;
+}
+.skill-level {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
 }
