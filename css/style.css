@@ -357,6 +357,9 @@ header nav a:visited {
 
 header nav a:hover {
     background-color: var(--background-color);
+     background-color: var(--background-color);
+    position: relative;
+    top: -3px;
 }
 
 header .btn {
