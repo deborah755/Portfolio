@@ -1,18 +1,18 @@
 :root {
-    --primary-color: #3E3028;
-    --secondary-color: #6F4E37;
-    --accent-color: #C19A6B;
-    --background-color: #F5EFE6;
-    --text-color: #3E3028;
+    --primary-color: #172B4D;
+    --secondary-color: #24466B;
+    --accent-color: #78A9D4;
+    --background-color: #F4F7FB;
+    --text-color: #26384D;
 
    
-    --orange-color: #FF8C00;
-    --light-orange: #ff872b;
-    --dark-orange: #E67300;
-    --brown-color: #8B5E3C;
-    --light-blue: #d5dde8;
-    --dark-blue: #1f5fa8;
-    --text-muted: #5a6b7d;
+    --orange-color: #4F8FC2;
+    --light-orange: #A9CDEB;
+    --dark-orange: #315F88;
+    --brown-color: #24466B;
+    --light-blue: #DCEAF5;
+    --dark-blue: #172B4D;
+    --text-muted: #526477;
     --white-color: white;
     --radius: 0.5rem;
 }
@@ -65,7 +65,7 @@ mark {
 }
 
 a {
-    color: #ff6f00;
+    color: #3D7EAF;
     text-decoration: none;
 }
 
@@ -86,7 +86,7 @@ code, pre {
 }
 
 .btn {
-    background-color: #ff5202;
+    background-color: #315F88;
     color: var(--white-color);
     font-family: inherit;
     font-size: 1rem;
@@ -135,7 +135,7 @@ iframe {
 }
 
 #contact {
-    background-color: #e8eef6;
+    background-color: #DCEAF5;
     background-image: linear-gradient(
         rgba(255, 255, 255, 0.55),
         rgba(255, 255, 255, 0.55)
@@ -208,7 +208,7 @@ a:hover {
 }
 
 a:active {
-    color: #CC5500;
+    color: #24466B;
 }
 
 .btn:hover {
@@ -224,13 +224,13 @@ ol li:first-child {
 }
 
 tbody tr:nth-child(even) {
-    background-color: #E5D5C3;
+    background-color: #E8F0F8;
 }
 
 .card:hover {
-     background-color: #f8d39d;
+     background-color: #DCEAF5;
     transform: translateY(-5px);
-    box-shadow: 0 8px 16px rgba(62, 48, 40, 0.2);
+    box-shadow: 0 8px 16px rgba(23, 43, 77, 0.2);
 }
 
 
@@ -256,7 +256,7 @@ a[download]::before {
 
 h2::before {
     content: "// ";
-    color: hsl(37, 91%, 55%);
+    color: #78A9D4;
 }
 
 h2 + p::first-line {
@@ -285,11 +285,16 @@ header img {
 
 header {
     text-align: center;
-     padding: 1rem;
+    padding: 1rem;
     gap: 0.4rem;
-    background-image: url("../images/pattern.png"),
-                      linear-gradient(135deg, var(--dark-blue), #0b2d55);
+   background-image:
+    linear-gradient(rgba(234, 243, 251, 0.85), rgba(234, 243, 251, 0.85)),
+    url("../images/pattern.png"),
+    linear-gradient(135deg, #172B4D, #78A9D4);
+    background-size: auto, cover;
     color: var(--white-color);
+     flex-direction: row;
+    flex-wrap: wrap;
 }
 
 section,
@@ -328,7 +333,7 @@ table {
 }
 
 th, td {
-    border: 1px solid #c5d0de;
+    border: 1px solid #C6D7E6;
     padding: 0.5rem 0.75rem;
 }
 
@@ -347,7 +352,7 @@ header h1 {
 }
 
 header .tagline {
-    color: rgba(62, 48, 40, 0.85);
+    color: rgba(23, 43, 77, 0.85);
 }
 
 header nav a:link,
@@ -358,7 +363,6 @@ header nav a:visited {
 
 header nav a:hover {
     background-color: var(--background-color);
-     background-color: var(--background-color);
     position: relative;
     top: -3px;
 }
@@ -370,7 +374,7 @@ header .btn {
 }
 
 dialog::backdrop {
-    background-color: rgba(139, 94, 60, 0.6);
+    background-color: rgba(23, 43, 77, 0.6);
 }
 
 .projects-intro {
@@ -440,7 +444,7 @@ a.back-to-top {
     text-align: center;
     background-color: var(--background-color);
     border-radius: var(--radius);
-    box-shadow: 0 4px 10px rgba(62, 48, 40, 0.15);
+    box-shadow: 0 4px 10px rgba(23, 43, 77, 0.15);
 }
 
 header {
@@ -655,7 +659,12 @@ header h1 {
 header img {
     display: inline-block;
     vertical-align: middle;
-    margin: 0 0.5rem;
+    margin: 0;
+}
+
+#logo,
+header img {
+    flex: 0 0 65px;
 }
 
 #logo {
