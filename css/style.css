@@ -439,9 +439,7 @@ a.back-to-top {
     padding: 2rem;
     text-align: center;
     background-color: var(--background-color);
-    border: 2px solid var(--accent-color);
-    border-radius: 1rem;
-    
+    border-radius: var(--radius);
     box-shadow: 0 4px 10px rgba(62, 48, 40, 0.15);
 }
 
@@ -718,4 +716,11 @@ dd {
 }
 .contact-links p {
     border-radius: var(--radius);
+}
+
+@media (pointer: coarse) {
+    .btn,
+    nav a {
+        min-height: 44px;
+    }
 }
