@@ -692,3 +692,7 @@ header nav a {
     padding: 0.3rem;
     margin: 0.1rem;
 }
+#about audio {
+    float: right;
+    margin: 0 0 1rem 1.5rem;
+}
