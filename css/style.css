@@ -724,3 +724,15 @@ dd {
         min-height: 44px;
     }
 }
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+a.back-to-top {
+    animation: bounce 1s infinite alternate;
+}
